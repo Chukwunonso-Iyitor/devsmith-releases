@@ -9,9 +9,9 @@ Light desktop apps for developers, built with Rust and GPUI.
 | MacFlux | Seeing what fills a Mac's disk, and cleaning what you choose |
 | SQLathe | Exploring databases: tables, maps, queries and dashboards |
 
-The first versions are on their way. They'll be under
-[Releases](https://github.com/Chukwunonso-Iyitor/devsmith-releases/releases), for Macs with
-Apple silicon.
+The first versions are out, for Macs with Apple silicon. Each app is a separate download under
+[Releases](https://github.com/Chukwunonso-Iyitor/devsmith-releases/releases), and its notes say
+how to open it the first time.
 
 ## Suggestions and problems
 
